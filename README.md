@@ -21,7 +21,7 @@ A club adds one line of code to its website. A chat button appears in the club's
 
 ## The business side
 
-I co-founded ClubPulse with Yuvraj Jaswal. We're now offering free pilots to a small group of "founding clubs" in exchange for feedback, with a founding rate that stays fixed for as long as they remain customers.
+I founded ClubPulse, and Yuvraj Jaswal joined me later. We're now offering free pilots to a small group of "founding clubs" in exchange for feedback, with a founding rate that stays fixed for as long as they remain customers.
 
 **Pricing.** One plan with everything in it, quoted per club and billed monthly with no long contract. Our first proposal, to a golf resort in Portugal, was a fixed monthly price after a free pilot. We chose one plan over tiers on purpose: club managers aren't software buyers, and a single price is easier to say yes to. Quoting per club lets a small nine-hole club pay less than a resort course.
 
@@ -63,4 +63,4 @@ Built with Next.js, hosted on Vercel, with a Supabase database and Anthropic's C
 
 ## The code
 
-The code is kept private because ClubPulse is a live business with a co-founder. I'm happy to walk through it in an interview, including the chat endpoint, the website lock and the spending caps.
+The code is kept private because ClubPulse is a live business. I'm happy to walk through it in an interview, including the chat endpoint, the website lock and the spending caps.

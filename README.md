@@ -43,7 +43,7 @@ I founded ClubPulse. I'm now offering free pilots to a small group of "founding 
 
 ## How it was built
 
-I built ClubPulse with Claude as my coding partner. I decided what the product does, how it looks, how it's priced and how it's protected: the per-club daily cap, the website lock, the rule that it never invents prices or claims a booking. Claude wrote most of the code to those decisions, and I tested it, questioned it and changed it until it worked the way a club manager would expect.
+I designed the product, set the pricing and tested how it answers, using AI (Claude) to write most of the code. How it looks and how it's protected were my decisions too: the per-club daily cap, the website lock, the rule that it never invents prices or claims a booking. I questioned it and changed it until it worked the way a club manager would expect.
 
 Built with Next.js, hosted on Vercel, with a Supabase database and Anthropic's Claude for the replies. Around 1,800 lines of code.
 
